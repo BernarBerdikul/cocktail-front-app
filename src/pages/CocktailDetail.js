@@ -11,27 +11,32 @@ const CocktailDetail = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  useEffect(() => {
-    const fetchData = async () => {
-      try {
-        setLoading(true);
-        setError(null);
-        const response = await axios.get(`https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=${id}`);
-        if (response.data.drinks && response.data.drinks.length > 0) {
-          setCocktail(response.data.drinks[0]);
-        } else {
-          setError(t('cocktailDetail.notFound'));
-        }
-      } catch (err) {
+useEffect(() => {
+  const controller = new AbortController();
+
+  (async () => {
+    try {
+      setLoading(true);
+      setError(null);
+
+      const response = await axios.get(
+        `https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=${id}`,
+        { signal: controller.signal }
+      );
+
+      if (response.data.drinks?.length) setCocktail(response.data.drinks[0]);
+      else setError(t('cocktailDetail.notFound'));
+    } catch (err) {
+      if (err.name !== 'CanceledError' && err.name !== 'AbortError') {
         setError(t('cocktailDetail.error'));
-        console.error('Error fetching cocktail details:', err);
-      } finally {
-        setLoading(false);
+        console.error(err);
       }
-    };
-    
-    fetchData();
-  }, [id, t]);
+    } finally {
+      setLoading(false);
+    }
+  })();
+  return () => controller.abort();
+}, [id, t]);
 
   const getIngredients = () => {
     if (!cocktail) return [];
