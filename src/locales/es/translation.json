@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "cocktails": "Cócteles",
+    "logo": "🍸 CocktailDB"
+  },
+  "home": {
+    "title": "Bienvenido a CocktailDB",
+    "subtitle": "Descubre increíbles recetas de cócteles de todo el mundo",
+    "cta": "Explorar Cócteles",
+    "features": {
+      "title": "Lo que encontrarás aquí",
+      "collection": {
+        "title": "Colección Extensa",
+        "description": "Navega por cientos de recetas de cócteles"
+      },
+      "instructions": {
+        "title": "Instrucciones Detalladas",
+        "description": "Instrucciones paso a paso para cada cóctel"
+      },
+      "search": {
+        "title": "Búsqueda Fácil",
+        "description": "Encuentra cócteles por nombre o navega por categoría"
+      }
+    }
+  },
+  "cocktailList": {
+    "title": "Colección de Cócteles",
+    "browseByLetter": "Navegar por primera letra:",
+    "loading": "Cargando cócteles...",
+    "error": "Error al cargar los cócteles. Por favor, inténtalo de nuevo.",
+    "noResults": "No se encontraron cócteles que empiecen con \"{{letter}}\""
+  },
+  "cocktailDetail": {
+    "backToCocktails": "← Volver a Cócteles",
+    "loading": "Cargando detalles del cóctel...",
+    "error": "Error al cargar los detalles del cóctel. Por favor, inténtalo de nuevo.",
+    "notFound": "Cóctel no encontrado",
+    "servedIn": "Servido en: {{glass}}",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "tags": "Etiquetas"
+  },
+  "footer": {
+    "copyright": "© 2024 CocktailDB App. Datos proporcionados por la API de TheCocktailDB.",
+    "visitApi": "Visitar TheCocktailDB"
+  },
+  "language": {
+    "selector": "Idioma",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch"
+  }
+}
+

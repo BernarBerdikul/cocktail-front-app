@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "cocktails": "Cocktails",
+    "logo": "🍸 CocktailDB"
+  },
+  "home": {
+    "title": "Willkommen bei CocktailDB",
+    "subtitle": "Entdecken Sie erstaunliche Cocktail-Rezepte aus aller Welt",
+    "cta": "Cocktails Durchsuchen",
+    "features": {
+      "title": "Was Sie hier finden",
+      "collection": {
+        "title": "Umfangreiche Sammlung",
+        "description": "Durchsuchen Sie Hunderte von Cocktail-Rezepten"
+      },
+      "instructions": {
+        "title": "Detaillierte Anweisungen",
+        "description": "Schritt-für-Schritt-Anweisungen für jeden Cocktail"
+      },
+      "search": {
+        "title": "Einfache Suche",
+        "description": "Finden Sie Cocktails nach Namen oder durchsuchen Sie nach Kategorie"
+      }
+    }
+  },
+  "cocktailList": {
+    "title": "Cocktail-Sammlung",
+    "browseByLetter": "Nach erstem Buchstaben durchsuchen:",
+    "loading": "Cocktails werden geladen...",
+    "error": "Fehler beim Laden der Cocktails. Bitte versuchen Sie es erneut.",
+    "noResults": "Keine Cocktails gefunden, die mit \"{{letter}}\" beginnen"
+  },
+  "cocktailDetail": {
+    "backToCocktails": "← Zurück zu Cocktails",
+    "loading": "Cocktail-Details werden geladen...",
+    "error": "Fehler beim Laden der Cocktail-Details. Bitte versuchen Sie es erneut.",
+    "notFound": "Cocktail nicht gefunden",
+    "servedIn": "Serviert in: {{glass}}",
+    "ingredients": "Zutaten",
+    "instructions": "Anweisungen",
+    "tags": "Tags"
+  },
+  "footer": {
+    "copyright": "© 2024 CocktailDB App. Daten bereitgestellt von der TheCocktailDB API.",
+    "visitApi": "TheCocktailDB besuchen"
+  },
+  "language": {
+    "selector": "Sprache",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch"
+  }
+}
+

@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "home": "Home",
+    "cocktails": "Cocktails",
+    "logo": "🍸 CocktailDB"
+  },
+  "home": {
+    "title": "Welcome to CocktailDB",
+    "subtitle": "Discover amazing cocktail recipes from around the world",
+    "cta": "Browse Cocktails",
+    "features": {
+      "title": "What you'll find here",
+      "collection": {
+        "title": "Extensive Collection",
+        "description": "Browse through hundreds of cocktail recipes"
+      },
+      "instructions": {
+        "title": "Detailed Instructions",
+        "description": "Step-by-step instructions for each cocktail"
+      },
+      "search": {
+        "title": "Easy Search",
+        "description": "Find cocktails by name or browse by category"
+      }
+    }
+  },
+  "cocktailList": {
+    "title": "Cocktail Collection",
+    "browseByLetter": "Browse by first letter:",
+    "loading": "Loading cocktails...",
+    "error": "Failed to fetch cocktails. Please try again.",
+    "noResults": "No cocktails found starting with \"{{letter}}\""
+  },
+  "cocktailDetail": {
+    "backToCocktails": "← Back to Cocktails",
+    "loading": "Loading cocktail details...",
+    "error": "Failed to fetch cocktail details. Please try again.",
+    "notFound": "Cocktail not found",
+    "servedIn": "Served in: {{glass}}",
+    "ingredients": "Ingredients",
+    "instructions": "Instructions",
+    "tags": "Tags"
+  },
+  "footer": {
+    "copyright": "© 2024 CocktailDB App. Data provided by TheCocktailDB API.",
+    "visitApi": "Visit TheCocktailDB"
+  },
+  "language": {
+    "selector": "Language",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch"
+  }
+}
+
