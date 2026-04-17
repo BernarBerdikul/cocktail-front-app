@@ -36,7 +36,7 @@ useEffect(() => {
     }
   })();
   return () => controller.abort();
-}, [id, t]);
+}, [id]);
 
   const getIngredients = () => {
     if (!cocktail) return [];
